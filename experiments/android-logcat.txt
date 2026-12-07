@@ -1,0 +1,59 @@
+--------- beginning of main
+12-07 18:46:31.004  5238  5238 I RxCatalog: 232 ms [main] lifecycle onStart
+12-07 18:46:31.041  5238  5238 I RxCatalog: 268 ms [main] request /ALL
+12-07 18:46:31.041  5238  5238 I RxCatalog: 269 ms [main] ui IDLE []
+12-07 18:46:35.866  5238  5238 I RxCatalog: 5093 ms [main] request q/ALL
+12-07 18:46:35.867  5238  5238 I RxCatalog: 5094 ms [main] ui IDLE []
+12-07 18:46:36.032  5238  5238 I RxCatalog: 5260 ms [main] request a/ALL
+12-07 18:46:36.032  5238  5238 I RxCatalog: 5260 ms [main] ui IDLE []
+12-07 18:46:36.084  5238  5238 I RxCatalog: 5311 ms [main] request ap/ALL
+12-07 18:46:36.085  5238  5238 I RxCatalog: 5313 ms [main] ui WAITING []
+12-07 18:46:36.161  5238  5238 I RxCatalog: 5388 ms [main] request app/ALL
+12-07 18:46:36.161  5238  5238 I RxCatalog: 5389 ms [main] cancel request ap/ALL
+12-07 18:46:36.163  5238  5238 I RxCatalog: 5391 ms [main] ui WAITING []
+12-07 18:46:36.476  5238  5323 I RxCatalog: 5703 ms [RxCachedThreadScheduler-1] source start app/ALL
+12-07 18:46:37.393  5238  5324 I RxCatalog: 6620 ms [RxCachedThreadScheduler-2] source result app/ALL [Apple, Pineapple]
+12-07 18:46:37.393  5238  5238 I RxCatalog: 6621 ms [main] ui RESULTS [Apple, Pineapple]
+12-07 18:46:38.270  5238  5238 I RxCatalog: 7497 ms [main] request ca/ALL
+12-07 18:46:38.272  5238  5238 I RxCatalog: 7499 ms [main] ui WAITING []
+12-07 18:46:38.581  5238  5323 I RxCatalog: 7808 ms [RxCachedThreadScheduler-1] source start ca/ALL
+12-07 18:46:38.887  5238  5238 I RxCatalog: 8114 ms [main] request pep/ALL
+12-07 18:46:38.887  5238  5238 I RxCatalog: 8115 ms [main] cancel request ca/ALL
+12-07 18:46:38.887  5238  5238 I RxCatalog: 8115 ms [main] source disposed ca/ALL
+12-07 18:46:38.888  5238  5238 I RxCatalog: 8115 ms [main] ui WAITING []
+12-07 18:46:39.195  5238  5323 I RxCatalog: 8422 ms [RxCachedThreadScheduler-1] source start pep/ALL
+12-07 18:46:40.099  5238  5324 I RxCatalog: 9326 ms [RxCachedThreadScheduler-2] source result pep/ALL [Pepper]
+12-07 18:46:40.099  5238  5238 I RxCatalog: 9327 ms [main] ui RESULTS [Pepper]
+12-07 18:46:41.060  5238  5238 I RxCatalog: 10287 ms [main] request pep/FRUIT
+12-07 18:46:41.060  5238  5238 I RxCatalog: 10287 ms [main] ui WAITING []
+12-07 18:46:41.373  5238  5323 I RxCatalog: 10600 ms [RxCachedThreadScheduler-1] source start pep/FRUIT
+12-07 18:46:42.275  5238  5324 I RxCatalog: 11502 ms [RxCachedThreadScheduler-2] source result pep/FRUIT []
+12-07 18:46:42.276  5238  5238 I RxCatalog: 11503 ms [main] ui RESULTS []
+12-07 18:46:43.239  5238  5238 I RxCatalog: 12467 ms [main] request pep/ALL
+12-07 18:46:43.240  5238  5238 I RxCatalog: 12467 ms [main] ui WAITING []
+12-07 18:46:43.547  5238  5323 I RxCatalog: 12774 ms [RxCachedThreadScheduler-1] source start pep/ALL
+12-07 18:46:44.452  5238  5324 I RxCatalog: 13680 ms [RxCachedThreadScheduler-2] source result pep/ALL [Pepper]
+12-07 18:46:44.456  5238  5238 I RxCatalog: 13683 ms [main] ui RESULTS [Pepper]
+12-07 18:46:45.440  5238  5238 I RxCatalog: 14667 ms [main] request /ALL
+12-07 18:46:45.440  5238  5238 I RxCatalog: 14668 ms [main] ui IDLE []
+12-07 18:46:45.447  5238  5238 I RxCatalog: 14675 ms [main] request error/ALL
+12-07 18:46:45.448  5238  5238 I RxCatalog: 14675 ms [main] ui WAITING []
+12-07 18:46:45.754  5238  5323 I RxCatalog: 14981 ms [RxCachedThreadScheduler-1] source start error/ALL
+12-07 18:46:46.656  5238  5324 I RxCatalog: 15884 ms [RxCachedThreadScheduler-2] source error error/ALL
+12-07 18:46:46.657  5238  5238 I RxCatalog: 15885 ms [main] ui ERROR []
+12-07 18:46:47.620  5238  5238 I RxCatalog: 16848 ms [main] request /ALL
+12-07 18:46:47.620  5238  5238 I RxCatalog: 16848 ms [main] ui IDLE []
+12-07 18:46:47.625  5238  5238 I RxCatalog: 16853 ms [main] request ap/ALL
+12-07 18:46:47.625  5238  5238 I RxCatalog: 16853 ms [main] ui WAITING []
+12-07 18:46:47.937  5238  5323 I RxCatalog: 17164 ms [RxCachedThreadScheduler-1] source start ap/ALL
+12-07 18:46:48.838  5238  5324 I RxCatalog: 18066 ms [RxCachedThreadScheduler-2] source result ap/ALL [Apple, Apricot, Pineapple]
+12-07 18:46:48.839  5238  5238 I RxCatalog: 18066 ms [main] ui RESULTS [Apple, Apricot, Pineapple]
+12-07 18:46:49.801  5238  5238 I RxCatalog: 19029 ms [main] request /ALL
+12-07 18:46:49.803  5238  5238 I RxCatalog: 19030 ms [main] ui IDLE []
+12-07 18:46:49.808  5238  5238 I RxCatalog: 19036 ms [main] request slow/ALL
+12-07 18:46:49.809  5238  5238 I RxCatalog: 19036 ms [main] ui WAITING []
+12-07 18:46:50.115  5238  5323 I RxCatalog: 19343 ms [RxCachedThreadScheduler-1] source start slow/ALL
+12-07 18:46:51.810  5238  5238 I RxCatalog: 21037 ms [main] lifecycle onStop
+12-07 18:46:51.811  5238  5238 I RxCatalog: 21039 ms [main] cancel request slow/ALL
+12-07 18:46:51.811  5238  5238 I RxCatalog: 21039 ms [main] source disposed slow/ALL
+12-07 18:46:51.820  5238  5238 I RxCatalog: 21048 ms [main] lifecycle onDestroy

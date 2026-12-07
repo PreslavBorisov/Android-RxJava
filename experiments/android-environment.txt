@@ -1,0 +1,3 @@
+Android release: 15
+API: 35
+Model: sdk_gphone64_x86_64
